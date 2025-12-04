@@ -1,0 +1,63 @@
+/* style.css */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212; /* Dark theme for crypto vibe */
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    max-width: 400px;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(45deg, #ffd700, #ff8c00); /* Golden gradient for ROX */
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0;
+    color: #000;
+}
+
+p {
+    margin: 5px 0;
+    font-size: 1.1em;
+    color: #000;
+}
+
+#earn-section {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#tap-button {
+    background: #ffd700;
+    color: #000;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.5em;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+#tap-button:hover {
+    background: #ff8c00;
+}
+
+footer a {
+    color: #ffd700;
+    text-decoration: none;
+}
